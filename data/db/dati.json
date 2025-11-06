@@ -1,0 +1,25 @@
+[
+    {
+      "_id": { "$oid": "68f63ad915130875138f38d9" },
+      "nome": "Samuele",
+      "cognome": "Faraguna",
+      "email": "faraguna994@gmail.com",
+      "password": "$2b$10$lPmItD.PmZEE.Gz/uL9Ef.PMMtC7nXodRScp4CJyI8SFi7YkCMwJW",
+      "ruolo": "utente",
+      "createdAt": { "$date": "2025-10-20T13:36:25.951Z" },
+      "updatedAt": { "$date": "2025-10-20T13:36:25.951Z" },
+      "__v": 0
+    },
+    {
+      "_id": { "$oid": "68f63c7a0dc95d2fead4d22f" },
+      "nome": "Luca",
+      "cognome": "Colombo",
+      "email": "luca@gmail.com",
+      "password": "$2b$10$MEXtvJjqP2e4SXIGExkuA.MS/eKveVA4f1CmD7vj2cb3RlF9L7neK",
+      "ruolo": "utente",
+      "createdAt": { "$date": "2025-10-20T13:43:22.444Z" },
+      "updatedAt": { "$date": "2025-10-20T13:43:22.444Z" },
+      "__v": 0
+    }
+  ]
+  

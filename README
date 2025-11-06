@@ -1,0 +1,36 @@
+# Web App — Node.js / Express / Passport / MongoDB
+
+Progetto universitario con autenticazione utente, routing API e gestione dati in MongoDB.
+
+---
+
+## Tecnologie
+
+- Node.js
+- Express
+- Passport
+- MongoDB
+- EJS (se hai view server side) / frontend statico in `public/`
+
+---
+
+## Installazione
+```bash
+npm install
+
+---
+
+## Database — MongoDB
+
+Il progetto richiede un’istanza MongoDB attiva.
+
+### Opzione — Locale
+Installare MongoDB Community Edition:
+https://www.mongodb.com/try/download/community
+
+Dopo l’installazione, puoi usare `mongosh` per accedere al database:
+
+```bash
+mongosh
+
+

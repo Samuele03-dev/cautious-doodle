@@ -1,0 +1,7 @@
+node_modules/
+.env
+uploads/
+client-secret.json
+google.txt
+mongodb.txt.pages
+*.log
